@@ -1,0 +1,17 @@
+{
+  "name": "uxd-checkout-signup-friction-audit",
+  "displayName": "Auditing Signup, Onboarding, and Checkout Flows to Cut Friction (Kiểm toán luồng đăng ký, Onboarding và thanh toán để giảm ma sát)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-checkout-signup-friction-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Signup, Onboarding, and Checkout Flows to Cut Friction | Kiểm toán luồng đăng ký, Onboarding và thanh toán để giảm ma sát - Rà soát có hệ thống các phễu đăng ký",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-checkout-signup-friction-audit (Kiểm toán luồng đăng ký, Onboarding và thanh toán để giảm ma sát) to my current task",
+    "Validate inputs and checklist for uxd-checkout-signup-friction-audit"
+  ]
+}
